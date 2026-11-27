@@ -158,7 +158,11 @@ accurate pronounciation, like sounding it out.
                 <br>
                 <br>
                 <br>
-                <textarea id='speaktext' style='font-family: SourceCodeProItalic; width: 70%; background-color: fff3d6;' placeholder='Input text for Kinito to speak here...'></textarea>
+                <div style='position: relative; display: inline-block; width: 70%;'>
+                    <textarea maxlength='200' id='speaktext' style='font-family: SourceCodeProItalic; width: 100%; background-color: fff3d6; resize: vertical;' placeholder='Input text for Kinito to speak here...' oninput='document.getElementById("charactercount").innerHTML = this.value.length + "/200"'></textarea>
+                    <t id='charactercount' style='position: absolute; font-size: 10px; left: 2px; bottom: 6px; color: #2d2c2280; pointer-events: none;'>0/200</t>
+                </div>
+                
                 <br>
                 <br>
                 <br>
